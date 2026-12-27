@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-27T11:02:26.472556+00:00",
+ "updated": "2026-12-27T17:20:46.747966+00:00",
  "exams": [
+  {
+   "n": "RRC WR Apprentice Recruitment 2026-27: Apply Online for 6,473 Posts",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "6473",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sun, 27 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/rrc-wr-apprentices-recruitment-2026/"
+  },
+  {
+   "n": "CRPF Paramedical Staff Recruitment 2026 Notification for 502 Posts",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "502",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sun, 27 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/crpf-paramedical-staff-recruitment-2026/"
+  },
+  {
+   "n": "IIFT Recruitment 2026: Apply Online for Network Manager and Computer Programmer Posts",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "cs",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sun, 27 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/iift-recruitment-2026-network-manager-computer-programmer/"
+  },
   {
    "n": "NLC India Apprenticeship Recruitment 2026 – Apply for 544 Graduate & Technician Apprentice Posts",
    "o": "Gujarat Govt",
@@ -611,45 +650,6 @@
    "et": "Posted Fri, 11 Dec 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/12/iffco-management-trainee-fa-recruitment-2026/"
-  },
-  {
-   "n": "Kadodara Nagar Palika Recruitment 2026 for Swachhata Marshal Posts",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Fri, 11 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/kadodara-nagar-palika-recruitment-2026-swachhata-marshal/"
-  },
-  {
-   "n": "DGFT Ahmedabad Recruitment 2026 for Young Professionals",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Fri, 11 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/dgft-ahmedabad-young-professional-recruitment-2026/"
-  },
-  {
-   "n": "Mahesana Municipal Corporation Swachhata Marshal Recruitment 2026",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Fri, 11 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/mahesana-municipal-corporation-swachhata-marshal-recruitment-2026/"
   },
   {
    "n": "GSSSB X-Ray Assistant, Operation Theatre Assistant, Surveyor and Work Assistant Posts Exam Date and Schedule 2027 Announced",
@@ -2771,19 +2771,6 @@
    "l": "https://www.marugujarat.in/age-calculator/"
   },
   {
-   "n": "jpg-to-pdf",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Fri, 18 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/jpg-to-pdf/"
-  },
-  {
    "n": "Bhavnagar Municipal Corporation (BMC) Junior Operator & Assistant Programmer Document Verification 2026",
    "o": "Gujarat Govt",
    "s": "now",
@@ -3018,19 +3005,6 @@
    "l": "https://www.marugujarat.in/2023/12/iit-gandhinagar-recruitment-64/"
   },
   {
-   "n": "IIT Gandhinagar Recruitment for Various Posts 2023",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Fri, 01 Dec 2023",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2023/12/iit-gandhinagar-recruitment-63/"
-  },
-  {
    "n": "GMRC Recruitment 2026 for Chief General Manager and General Manager Posts",
    "o": "Gujarat Govt",
    "s": "now",
@@ -3096,17 +3070,17 @@
    "l": "https://www.marugujarat.in/2026/12/pm-shri-jnv-dang-recruitment-2026/"
   },
   {
-   "n": "GMRC Recruitment 2026 for Civil Engineering Posts Notification Out",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "ci",
+   "n": "DGVCL Apprentice Lineman Electrical Assistant Written Exam Result 2026",
+   "o": "GUVNL group",
+   "s": "old",
+   "b": "el",
    "p": "",
    "fl": "",
    "fs": "Auto-detected from public feed – verify on OJAS",
    "ed": "",
-   "et": "Posted Wed, 02 Dec 2026",
+   "et": "Posted Mon, 07 Dec 2026",
    "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/gmrc-civil-engineering-recruitment/"
+   "l": "https://www.marugujarat.in/2026/12/dgvcl-apprentice-lineman/"
   },
   {
    "n": "Gujarat Metro Rail Corporation (GMRC) Recruitment 2026 for Various Posts",
@@ -3120,19 +3094,6 @@
    "et": "Posted Wed, 02 Dec 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/12/gujarat-metro-rail-corporation-gmrc-7/"
-  },
-  {
-   "n": "DGVCL Apprentice Lineman Electrical Assistant Written Exam Result 2026",
-   "o": "GUVNL group",
-   "s": "old",
-   "b": "el",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Mon, 07 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/dgvcl-apprentice-lineman/"
   },
   {
    "n": "Gujarat Metro Rail Corporation (GMRC) Rolling Stock Recruitment 2026",
@@ -3291,6 +3252,19 @@
    "l": "https://www.marugujarat.in/2026/12/gsacs-surat-laboratory-technician/"
   },
   {
+   "n": "GMRC Recruitment 2026 for Civil Engineering Posts Notification Out",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "ci",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Wed, 02 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/gmrc-civil-engineering-recruitment/"
+  },
+  {
    "n": "Junagadh Agricultural University (JAU) Non-Teaching Class-3 Recruitment 2026",
    "o": "Gujarat Govt",
    "s": "now",
@@ -3395,7 +3369,7 @@
    "l": "https://www.marugujarat.in/2026/11/tarapur-nagarpalika-manager/"
   },
   {
-   "n": "AMC Assistant Technical Supervisor Light Exam Date 2025-2026",
+   "n": "Kadodara Nagar Palika Recruitment 2026 for Swachhata Marshal Posts",
    "o": "Gujarat Govt",
    "s": "now",
    "b": "any",
@@ -3405,7 +3379,20 @@
    "ed": "",
    "et": "Posted Fri, 11 Dec 2026",
    "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/amc-light-department-exam-date-2025-2026/"
+   "l": "https://www.marugujarat.in/2026/12/kadodara-nagar-palika-recruitment-2026-swachhata-marshal/"
+  },
+  {
+   "n": "Mahesana Municipal Corporation Swachhata Marshal Recruitment 2026",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Fri, 11 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/mahesana-municipal-corporation-swachhata-marshal-recruitment-2026/"
   },
   {
    "n": "Dhrangadhra Municipality Swachhata Marshal Recruitment 2026",
@@ -3523,19 +3510,6 @@
    "et": "Posted Thu, 15 Oct 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/10/amc-asst-estate-officer-sub-inspector-re-exam-cancelled/"
-  },
-  {
-   "n": "Gujarat Police Motor Transport PSI & HCDM-I Written Exam Marks Declared",
-   "o": "GPRB",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Tue, 13 Oct 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/10/gujarat-police-motor-transport-psi-hcdm-i-marks-declared-rechecking/"
   },
   {
    "n": "Surat Municipal Corporation Clerk-III Final Answer Key 2026 Released",
@@ -4628,6 +4602,19 @@
    "et": "Posted Fri, 06 Nov 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/11/gpsc-preliminary-exam-date-revised-2027/"
+  },
+  {
+   "n": "Gujarat Police Motor Transport PSI & HCDM-I Written Exam Marks Declared",
+   "o": "GPRB",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Tue, 13 Oct 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/10/gujarat-police-motor-transport-psi-hcdm-i-marks-declared-rechecking/"
   },
   {
    "n": "Gujarat LRD Lokrakshak DV Call Letter 2026 Released",
