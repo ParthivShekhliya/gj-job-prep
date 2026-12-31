@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:45:27.706810+00:00",
+ "updated": "2026-12-31T11:39:20.284940+00:00",
  "exams": [
   {
    "n": "Download Gujarat Rozgaar Samachar (30-12-2026)",
@@ -2694,7 +2694,7 @@
   },
   {
    "n": "exam-countdown",
-   "o": "GSSSB",
+   "o": "Gujarat Govt",
    "s": "now",
    "b": "any",
    "p": "",
@@ -4630,6 +4630,19 @@
    "l": "https://www.marugujarat.in/2026/12/gpssb-mukhya-sevika-exam-date-schedule-revised-2026/"
   },
   {
+   "n": "OJAS Updates",
+   "o": "GPSC",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Thu, 31 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/ojas-updates/"
+  },
+  {
    "n": "GPSC Preliminary Exam Date Revised for Various Posts (2027)",
    "o": "GPSC",
    "s": "now",
@@ -5018,19 +5031,6 @@
    "et": "Posted Fri, 25 Sep 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/09/gujarat-high-court-librarian/"
-  },
-  {
-   "n": "Rajkot District Panchayat Assistant Advisor Recruitment 2025",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Sat, 29 Aug 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/08/rajkot-district-panchayat-assistant-advisor-recruitment-2025/"
   }
  ]
 }
