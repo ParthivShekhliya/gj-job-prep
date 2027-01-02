@@ -1,6 +1,45 @@
 {
- "updated": "2027-01-02T09:12:43.213337+00:00",
+ "updated": "2027-01-02T16:15:06.920691+00:00",
  "exams": [
+  {
+   "n": "OICL Administrative Officer Recruitment 2026: Apply Online for 596 AO Posts",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sat, 02 Jan 2027",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2027/01/oicl-administrative-officer-recruitment/"
+  },
+  {
+   "n": "UPSC Combined Defence Services Examination (I) 2026 Final Results Declared",
+   "o": "Gujarat Govt",
+   "s": "old",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sat, 02 Jan 2027",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2027/01/upsc-cds-i-examination-2026-final-results-declared/"
+  },
+  {
+   "n": "Ahmedabad Rozgaar Bharti Melo 2027: Walk-in Interview Details and Guidelines",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Sat, 02 Jan 2027",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2027/01/ahmedabad-rozgaar-bharti-melo-2027/"
+  },
   {
    "n": "GSSSB CCE Answer Key 2027: Provisional Key and Objection Dates Released",
    "o": "GSSSB",
@@ -28,7 +67,7 @@
    "l": "https://www.marugujarat.in/2027/01/gsssb-municipal-accountant-provisional-answer-key-2026/"
   },
   {
-   "n": "Sarvajanik Education Society Recruitment 2025 for Various Teaching and Non-Teaching Posts",
+   "n": "Sarvajanik Education Society Recruitment 2027 for Various Teaching and Non-Teaching Posts",
    "o": "Gujarat Govt",
    "s": "now",
    "b": "any",
@@ -611,45 +650,6 @@
    "et": "Posted Mon, 14 Dec 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/12/armed-forces-tribunal-recruitment-2026/"
-  },
-  {
-   "n": "MHA DCPW Recruitment 2026: Apply for Assistant Section Officer and Other Posts",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Mon, 14 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/mha-dcpw-recruitment-2026/"
-  },
-  {
-   "n": "Ministry of Science and Technology Attache Recruitment 2026",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Mon, 14 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/ministry-of-science-and-technology-attache-recruitment-2026/"
-  },
-  {
-   "n": "Department of Economic Affairs Technical Officer Recruitment 2026",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Mon, 14 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/dept-of-economic-affairs-technical-officer-recruitment-2025/"
   },
   {
    "n": "GSSSB CCE Group A and Group B Preliminary Exam Call Letter 2026",
@@ -2355,6 +2355,19 @@
    "l": "https://www.marugujarat.in/2025/10/gpsc-exam-schedule-2025/"
   },
   {
+   "n": "MHA DCPW Recruitment 2026: Apply for Assistant Section Officer and Other Posts",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Mon, 14 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/mha-dcpw-recruitment-2026/"
+  },
+  {
    "n": "GPRB Technical (Wireless) Cadre DV List and Call Letter Released 2026",
    "o": "GPRB",
    "s": "now",
@@ -2940,6 +2953,19 @@
    "l": "https://www.marugujarat.in/2023/12/iit-gandhinagar-recruitment-64/"
   },
   {
+   "n": "Ministry of Science and Technology Attache Recruitment 2026",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Mon, 14 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/ministry-of-science-and-technology-attache-recruitment-2026/"
+  },
+  {
    "n": "GRID Controller of India Limited (GRID-INDIA) Graduate Apprentice Recruitment 2026-27",
    "o": "Gujarat Govt",
    "s": "now",
@@ -3029,19 +3055,6 @@
    "et": "Posted Tue, 08 Dec 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/12/rozgaar-bharti-melo-11-12-2026-apply-now-for-various-posts/"
-  },
-  {
-   "n": "Bank of Baroda Recruitment 2026: Apply Online for 105 Manager and Officer Vacancies",
-   "o": "Gujarat Govt",
-   "s": "now",
-   "b": "any",
-   "p": "",
-   "fl": "",
-   "fs": "Auto-detected from public feed – verify on OJAS",
-   "ed": "",
-   "et": "Posted Tue, 08 Dec 2026",
-   "sy": "See official notification",
-   "l": "https://www.marugujarat.in/2026/12/bank-of-baroda-recruitment-2026/"
   },
   {
    "n": "DGVCL Apprentice Lineman Electrical Assistant Written Exam Result 2026",
@@ -3328,6 +3341,19 @@
    "et": "Posted Tue, 03 Nov 2026",
    "sy": "See official notification",
    "l": "https://www.marugujarat.in/2026/11/dhari-nagar-seva-sadan/"
+  },
+  {
+   "n": "Department of Economic Affairs Technical Officer Recruitment 2026",
+   "o": "Gujarat Govt",
+   "s": "now",
+   "b": "any",
+   "p": "",
+   "fl": "",
+   "fs": "Auto-detected from public feed – verify on OJAS",
+   "ed": "",
+   "et": "Posted Mon, 14 Dec 2026",
+   "sy": "See official notification",
+   "l": "https://www.marugujarat.in/2026/12/dept-of-economic-affairs-technical-officer-recruitment-2025/"
   },
   {
    "n": "Kadodara Nagar Palika Recruitment 2026 for Swachhata Marshal Posts",
